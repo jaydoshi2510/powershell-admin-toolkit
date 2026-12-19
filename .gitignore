@@ -1,0 +1,26 @@
+# Logs and generated output
+*.log
+*.tmp
+output/
+reports/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# PowerShell transcripts and local settings
+*.transcript
+*.local.ps1
