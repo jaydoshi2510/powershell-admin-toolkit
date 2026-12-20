@@ -5,7 +5,7 @@ Windows helpdesk call: What machine is this? How long has it been up? Is the
 disk full? Is the service running? Who is signed in? What IP and DNS settings
 does it have?
 
-Built by **Jay Doshi** (Kitchener, Ontario) — IT support / application support.
+Built by **Jay Doshi** (Kitchener, Ontario), IT support / application support.
 Repository: <https://github.com/jaydoshi2510/powershell-admin-toolkit>
 
 ## The problem
@@ -34,7 +34,7 @@ works the way a PowerShell user would expect.
 
 - Windows 10/11 or Windows Server
 - Windows PowerShell 5.1 (built into Windows) **or** PowerShell 7 on Windows
-- No administrator rights needed for normal use, and no modules to install —
+- No administrator rights needed for normal use, and no modules to install -
   the scripts use only built-in cmdlets (`Get-CimInstance`, `Get-Service`,
   `Get-NetIPConfiguration`, `Get-LocalUser` where available)
 
@@ -54,7 +54,7 @@ powershell -ExecutionPolicy Bypass -File .\scripts\Get-SystemInfo.ps1
 ## Usage and example output
 
 The output below is **illustrative example output in the format these scripts
-produce on Windows** — it was written by hand for this README, not captured
+produce on Windows**, it was written by hand for this README, not captured
 from a live machine (see [Testing](#testing) for why).
 
 ```powershell
@@ -108,7 +108,7 @@ Wi-Fi   Intel(R) Wi-Fi 6 AX201   Up     192.168.1.42  192.168.1.1 192.168.1.1, 8
 
 These scripts are safe to run on a user's machine during a support call:
 
-- They only **read** information — CIM queries, `Get-Service`,
+- They only **read** information, CIM queries, `Get-Service`,
   `Get-NetIPConfiguration`, and the current Windows identity.
 - They contain **no state-changing cmdlets at all**: nothing that creates,
   deletes, modifies, starts, or stops anything. This is enforced by an
@@ -146,7 +146,7 @@ python3 tests/Test-Scripts.py
 ```
 
 Result at time of writing: **all 5 scripts pass**. The checker itself was also
-verified with a negative test — deliberately adding a destructive cmdlet to a
+verified with a negative test, deliberately adding a destructive cmdlet to a
 copy of a script makes the suite fail, as intended.
 
 Static checks catch structural and safety problems; they are not a substitute
@@ -166,7 +166,7 @@ matches the examples above.
   `Win32_LogicalDisk`, `Win32_Service`) and built-in networking cmdlets.
 - Honest scope: this is local-machine diagnostics. It does **not** administer
   a directory or device-management platform, and it makes no claim to
-  hands-on Active Directory or Intune expertise — those are areas I am
+  hands-on Active Directory or Intune expertise, those are areas I am
   building toward, alongside my Microsoft 365 and Azure experience.
 
 ## Future improvements
